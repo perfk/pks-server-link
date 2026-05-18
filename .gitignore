@@ -1,0 +1,17 @@
+# Workbench
+.bin/
+*.bin
+*.log
+*.tmp
+.active
+resourceDatabase.rdb
+UserMaps.desc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project Local
+$profile:*
+*.json
+!PK_ServerLinkConfig.json

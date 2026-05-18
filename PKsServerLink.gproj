@@ -1,0 +1,14 @@
+GameProject {
+ ID "PKsServerLink"
+ GUID "8C1A17CBBE96EA39"
+ TITLE "PKs Server Link"
+ Dependencies {
+  "58D0FB3206B6F859" "0315131312150202"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}
